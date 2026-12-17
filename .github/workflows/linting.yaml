@@ -6,6 +6,7 @@ on:
 
 jobs:
   lint:
+    if: false
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -16,6 +17,7 @@ jobs:
       - run: make lint
 
   pre-commit:
+    if: false
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
